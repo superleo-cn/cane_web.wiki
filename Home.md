@@ -6,6 +6,7 @@
 
 GPS位置信息表 gps-collections：
 * device_id - 设备号
+* orientation - 电量
 * latitude - 经度
 * longitude - 纬度
 * acc - 定位的精准度单位米
