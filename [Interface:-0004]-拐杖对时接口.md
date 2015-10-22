@@ -1,6 +1,6 @@
 <table>
     <tr>
-        <td colspan="2">4、拐杖对时接口 - /fw/public/api/gz-data-apis/currenttime - POST</td>
+        <td colspan="2">拐杖对时接口 - /fw/public/api/gz-data-apis/currenttime - POST</td>
     </tr>
     <tr>
         <td colspan="2">返回当前服务器日期。</td>
