@@ -8,7 +8,7 @@ GPS位置信息表 gps-collections：
 * device_id - 设备号
 * latitude - 经度
 * longitude - 纬度
-* acc - 
+* acc - 定位的精准度单位米
 * cell_id - 基站
 * lac - 
 * plmn - 移动公司识别号
