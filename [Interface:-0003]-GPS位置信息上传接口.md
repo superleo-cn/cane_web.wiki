@@ -26,7 +26,7 @@
     </tr>
     <tr>
         <td>orientation</td>
-        <td>纬度</td>
+        <td>电量</td>
     </tr>
     <tr>
         <td>acc</td>
