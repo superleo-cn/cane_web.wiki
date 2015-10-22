@@ -48,11 +48,26 @@
         <td>第一次开机。</td>
     </tr>
     <tr>
-        <td>{"sign":"imsiback","status":"Success",”time_init”:”2015-07-17 14:59:23”} </td>
+        <td>
+<pre>
+{  
+    "sign":"imsiback",
+    "status":"Success",
+    "time_init": "2015-07-17 14:59:23"
+}
+</pre>
+        </td>
         <td>发送成功</td>
     </tr>
     <tr>
-        <td>{"sign":"imsiback","status":"Illegal"}</td>
+        <td>
+<pre>
+{  
+    "sign":"imsiback",
+    "status":"Illegal"
+}
+</pre>
+        </td>
         <td>发送失败，联通表id不存在。</td>
     </tr>
     </tr>
