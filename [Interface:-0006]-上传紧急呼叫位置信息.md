@@ -70,27 +70,10 @@
         <td>
 <pre>
 {  
-    "sign":"hrt_no",
-    "status":"No"
+    "sign":"Success"
 }
 </pre></td>
-        <td>没有最新的数据。</td>
-    </tr>
-    <tr>
-        <td>
-<pre>
-{  
-    "sign":"heart",
-    "status":"Success",
-    "data":{  
-        "sos_one":"111",
-        "sos_two":"222",
-        "gps_switch":1
-    }
-}
-</pre>
-        </td>
-        <td>有更新数。</td>
+        <td>返回结果。</td>
     </tr>
 </table>
 
