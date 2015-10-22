@@ -18,11 +18,11 @@
     </tr>
     <tr>
         <td>imsi</td>
-        <td>未知</td>
+        <td>移动识别标识</td>
     </tr>
     <tr>
         <td>iccid</td>
-        <td>未知</td>
+        <td>SIM卡的识别标识</td>
     </tr>
     <tr>
         <td colspan="2">输出参数</td>
