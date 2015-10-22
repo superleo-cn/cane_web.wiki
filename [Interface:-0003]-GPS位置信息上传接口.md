@@ -17,6 +17,34 @@
         <td>提交的手杖设备号</td>
     </tr>
     <tr>
+        <td>latitude</td>
+        <td>经度</td>
+    </tr>
+    <tr>
+        <td>longitude</td>
+        <td>纬度</td>
+    </tr>
+    <tr>
+        <td>orientation</td>
+        <td>纬度</td>
+    </tr>
+    <tr>
+        <td>acc</td>
+        <td>定位的精准度单位米</td>
+    </tr>
+    <tr>
+        <td>cellId</td>
+        <td>蜂窝小区ID的位置</td>
+    </tr>
+    <tr>
+        <td>lac</td>
+        <td>位置区码</td>
+    </tr>
+    <tr>
+        <td>plmn</td>
+        <td>移动公司识别号</td>
+    </tr>
+    <tr>
         <td colspan="2">输出参数</td>
     </tr>
     <tr>
