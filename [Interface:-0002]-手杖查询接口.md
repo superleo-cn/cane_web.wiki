@@ -1,6 +1,6 @@
 <table>
     <tr>
-        <td colspan="2">手杖开机上传imsi和iccid接口 - /fw/public/api/gz-data-apis/getStatus - POST</td>
+        <td colspan="2">手杖查询接口 - /fw/public/api/gz-data-apis/getStatus - POST</td>
     </tr>
     <tr>
         <td colspan="2">手杖查询接口，查询当前手杖的相关设置信息。</td>
