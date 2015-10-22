@@ -3,7 +3,9 @@
         <td colspan="2">上传紧急呼叫位置信息接口 - /fw/public/api/gz-data-apis/soslocation - POST</td>
     </tr>
     <tr>
-        <td colspan="2">上传紧急呼叫位置信息。state：报警处理状态，1代表电话已拨通，0代表电话未拨通。Time：报警时间，以报警按钮按下时间为准。
+        <td colspan="2">上传紧急呼叫位置信息。
+<br /> state：报警处理状态，1代表电话已拨通，0代表电话未拨通。
+<br /> Time：报警时间，以报警按钮按下时间为准。
         </td>
     </tr>
     <tr>
