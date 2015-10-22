@@ -37,7 +37,7 @@
 {  
     "sign":"imsiback",
     "status":"Success",
-    ”time_init”:    ”2015-07-17 14:59:23    ”,
+    "time_init": "2015-07-17 14:59:23",
     "data":{  
         "sos_one":"111",
         "sos_two":"222",
@@ -48,167 +48,12 @@
         <td>第一次开机。</td>
     </tr>
     <tr>
-        <td>{"code":"-1","datas":null}</td>
-        <td>后台出错.</td>
+        <td>{"sign":"imsiback","status":"Success",”time_init”:”2015-07-17 14:59:23”} </td>
+        <td>发送成功</td>
     </tr>
     <tr>
-        <td> 
-<pre>
-{
-    "code":"1",
-    "datas":[
-        {
-            "id":{
-                "braceletId":"1234567",
-                "dataDate":"20150703"
-            },
-            "avgMotionState":0.5073000192642212,
-            "minMotionState":0.0,
-            "maxMotionState":1.0,
-            "avgPulseState":20.0,
-            "minPulseState":59.934600830078125,
-            "maxPulseState":100.0,
-            "avgTemperature":30.0,
-            "minTemperature":34.92599105834961,
-            "maxTemperature":39.900001525878906,
-            "avgSbp":40.0,
-            "minSbp":49.94169998168945,
-            "maxSbp":60.0,
-            "avgDbp":63.0,
-            "minDbp":90.37920379638672,
-            "maxDbp":127.0
-        },
-        {
-            "id":{
-                "braceletId":"1234567",
-                "dataDate":"20150702"
-            },
-            "avgMotionState":0.49570000171661377,
-            "minMotionState":0.0,
-            "maxMotionState":1.0,
-            "avgPulseState":20.0,
-            "minPulseState":60.12699890136719,
-            "maxPulseState":100.0,
-            "avgTemperature":30.0,
-            "minTemperature":34.93952941894531,
-            "maxTemperature":39.900001525878906,
-            "avgSbp":40.0,
-            "minSbp":50.02859878540039,
-            "maxSbp":60.0,
-            "avgDbp":63.0,
-            "minDbp":90.5719985961914,
-            "maxDbp":127.0
-        },
-        {
-            "id":{
-                "braceletId":"1234567",
-                "dataDate":"20150701"
-            },
-            "avgMotionState":0.5037000179290771,
-            "minMotionState":0.0,
-            "maxMotionState":1.0,
-            "avgPulseState":20.0,
-            "minPulseState":60.0536994934082,
-            "maxPulseState":100.0,
-            "avgTemperature":30.0,
-            "minTemperature":34.95012664794922,
-            "maxTemperature":39.900001525878906,
-            "avgSbp":40.0,
-            "minSbp":49.939998626708984,
-            "maxSbp":60.0,
-            "avgDbp":63.0,
-            "minDbp":90.94200134277344,
-            "maxDbp":127.0
-        },
-        {
-            "id":{
-                "braceletId":"1234567",
-                "dataDate":"20150630"
-            },
-            "avgMotionState":0.5004000067710876,
-            "minMotionState":0.0,
-            "maxMotionState":1.0,
-            "avgPulseState":20.0,
-            "minPulseState":59.84120178222656,
-            "maxPulseState":100.0,
-            "avgTemperature":30.0,
-            "minTemperature":34.95278549194336,
-            "maxTemperature":39.900001525878906,
-            "avgSbp":40.0,
-            "minSbp":49.996700286865234,
-            "maxSbp":60.0,
-            "avgDbp":63.0,
-            "minDbp":90.66400146484375,
-            "maxDbp":127.0
-        },
-        {
-            "id":{
-                "braceletId":"1234567",
-                "dataDate":"20150629"
-            },
-            "avgMotionState":0.5016999840736389,
-            "minMotionState":0.0,
-            "maxMotionState":1.0,
-            "avgPulseState":20.0,
-            "minPulseState":59.67839813232422,
-            "maxPulseState":100.0,
-            "avgTemperature":30.0,
-            "minTemperature":34.932518005371094,
-            "maxTemperature":39.900001525878906,
-            "avgSbp":40.0,
-            "minSbp":50.01250076293945,
-            "maxSbp":60.0,
-            "avgDbp":63.0,
-            "minDbp":90.62650299072266,
-            "maxDbp":127.0
-        },
-        {
-            "id":{
-                "braceletId":"1234567",
-                "dataDate":"20150628"
-            },
-            "avgMotionState":0.5060999989509583,
-            "minMotionState":0.0,
-            "maxMotionState":1.0,
-            "avgPulseState":20.0,
-            "minPulseState":59.82500076293945,
-            "maxPulseState":100.0,
-            "avgTemperature":30.0,
-            "minTemperature":34.94081115722656,
-            "maxTemperature":39.900001525878906,
-            "avgSbp":40.0,
-            "minSbp":49.96590042114258,
-            "maxSbp":60.0,
-            "avgDbp":63.0,
-            "minDbp":91.12079620361328,
-            "maxDbp":127.0
-        },
-        {
-            "id":{
-                "braceletId":"1234567",
-                "dataDate":"20150627"
-            },
-            "avgMotionState":0.4973999857902527,
-            "minMotionState":0.0,
-            "maxMotionState":1.0,
-            "avgPulseState":20.0,
-            "minPulseState":60.03179931640625,
-            "maxPulseState":100.0,
-            "avgTemperature":30.0,
-            "minTemperature":34.957176208496094,
-            "maxTemperature":39.900001525878906,
-            "avgSbp":40.0,
-            "minSbp":49.97460174560547,
-            "maxSbp":60.0,
-            "avgDbp":63.0,
-            "minDbp":90.83580017089844,
-            "maxDbp":127.0
-        }
-    ]
-}
-
-</pre>
-        </td>
-        <td>数据获取成功.</td>
+        <td>{"sign":"imsiback","status":"Illegal"}</td>
+        <td>发送失败，联通表id不存在。</td>
+    </tr>
     </tr>
    </table>
