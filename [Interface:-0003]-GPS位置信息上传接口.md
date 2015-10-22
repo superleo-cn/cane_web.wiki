@@ -65,37 +65,18 @@
         <td>
 <pre>
 {  
-    Phone_con: &5c0f&718a:13128988634,
-               &718a&9e4f:18570616136,
-               &007a&0068&0061:12345678996,
-    {  
-        "sign":"heart",
-        "status":"Success",
-        "data":{  
-            "sos_one":"075585259076",
-            "sos_two":"null",
-            "gps_switch":1
-        },
-        "Phone_num":3
+    "sign":"heart",
+    "status":"Success",
+    "data":{  
+        "sos_one":"111",
+        "sos_two":"222",
+        "gps_switch":1
     }
 }
 </pre>
         </td>
         <td>有更新数。</td>
     </tr>
-    <tr>
-        <td>
-<pre>
-{  
-    "sign":"Not exist",
-    "status":"No"
-}
-</pre>
-        </td>
-        <td>第一次开机注册不成功，心跳的时候发现没有注册，如果device_to_sim有此帐号，则自动注册，否则返回不存在。</td>
-    </tr>
 </table>
 
-相关参数说明：
-
-* Phone_con - 常用联系人,最多10个。因为底层用的c语言不能识别中文字符，所以要转码，用的是uft-8,转换为unicode。
+相关参数说明参加Home page。
