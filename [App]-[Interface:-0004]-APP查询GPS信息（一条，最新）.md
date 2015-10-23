@@ -75,3 +75,6 @@
 
 * flag - 0为GPS信息，1为基站信息。
 * pageCount - 分页得到的总数，分页大小在后台自己配置
+* Device_to_sim 表 - 是联通导入表，需要先建立此表，然后才可以操作其他。
+* Gz_stauts 表 - 是拐杖状态表
+* Gpa_collection 表 - 是位置坐标表
