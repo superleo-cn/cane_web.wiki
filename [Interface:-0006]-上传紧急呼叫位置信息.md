@@ -49,7 +49,7 @@
     </tr>
     <tr>
         <td>imsi</td>
-        <td>移动公司识别号</td>
+        <td>SIM卡的唯一ID</td>
     </tr>
     <tr>
         <td>state</td>
