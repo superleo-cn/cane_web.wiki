@@ -1,6 +1,6 @@
 <table>
     <tr>
-        <td colspan="2">查询GPS轨迹信息 - /fw/public/gps-collections/devid_filter/${device_id}/time/${time} - GET </td>
+        <td colspan="2">查询GPS轨迹信息 - /fw/public/gps-collections/devid_filter/${device_id}/time/${time}/page/{} - GET </td>
     </tr>
     <tr>
         <td colspan="2">获取GPS的规矩信息。
@@ -20,6 +20,10 @@
     <tr>
         <td>time</td>
         <td>请求时间 (long类型，精确到yyyyMMddHHmmss)</td>
+    </tr>
+    <tr>
+        <td>page</td>
+        <td>当前第几页</td>
     </tr>
     <tr>
         <td>
@@ -88,4 +92,5 @@
 
 相关参数说明：
 
-* flag=0为GPS信息，flag=1为基站信息。
+* flag - 0为GPS信息，1为基站信息。
+* pageCount - 分页得到的总数，分页大小在后台自己配置
