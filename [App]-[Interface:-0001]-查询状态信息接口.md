@@ -22,6 +22,13 @@
         <td>token的值</td>
     </tr>
     <tr>
+        <td colspan="2">输出参数</td>
+    </tr>
+    <tr>
+        <td>返回示例代码</td>
+        <td>说明</td>
+    </tr>
+    <tr>
         <td>
 <pre>
 {  
