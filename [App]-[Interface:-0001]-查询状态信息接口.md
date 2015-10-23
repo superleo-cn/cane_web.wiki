@@ -3,7 +3,8 @@
         <td colspan="2">查询状态信息接口 - /fw/public/gz-datas/getGzData - POST</td>
     </tr>
     <tr>
-        <td colspan="2">has_new_data 为1时说明没有同步成功，为0时候说明同步成功，当程序退出时也同步消息，6分钟后如果失败  </td>
+        <td colspan="2">has_new_data 为1时说明没有同步成功，为0时候说明同步成功，当程序退出时也同步消息，如不成功，则下次心跳再同步。
+  </td>
     </tr>
     <tr>
         <td colspan="2">输入参数</td>
