@@ -1,10 +1,9 @@
 <table>
     <tr>
-        <td colspan="2">查询GPS轨迹信息 - /fw/public/gps-collections/devid_filter/${device_id}/time/${time}/page/${page} - GET </td>
+        <td colspan="2">查询GPS轨迹信息 - /fw/public/gps-collections/devid_filter/${device_id}/time/${time}/page/${page}?ak=${token} - GET </td>
     </tr>
     <tr>
-        <td colspan="2">获取GPS的规矩信息。
-  </td>
+        <td colspan="2">获取GPS的规矩信息。</td>
     </tr>
     <tr>
         <td colspan="2">输入参数</td>
@@ -18,12 +17,33 @@
         <td>提交的手杖设备号</td>
     </tr>
     <tr>
+        <td>ak</td>
+        <td>token的值</td>
+    </tr>
+    <tr>
         <td>time</td>
         <td>请求时间 (long类型，精确到yyyyMMddHHmmss)</td>
     </tr>
     <tr>
         <td>page</td>
         <td>当前第几页</td>
+    </tr>
+    <tr>
+        <td>返回示例代码</td>
+        <td>说明</td>
+    </tr>
+    <tr>
+        <td>
+<pre>
+{
+    "status":{
+        "code":100001,
+        "message":"denied"
+    },
+    "data":null
+}
+</pre></td>
+        <td>Token 错误。</td>
     </tr>
     <tr>
         <td>
