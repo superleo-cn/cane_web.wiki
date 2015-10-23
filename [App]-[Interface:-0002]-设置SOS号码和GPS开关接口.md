@@ -26,7 +26,7 @@
     </tr>
     <tr>
         <td>gps_switch</td>
-        <td>是否开始GPS上报</td>
+        <td>是否开启GPS上报</td>
     </tr>
     <tr>
         <td>
