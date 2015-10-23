@@ -1,6 +1,6 @@
 <table>
     <tr>
-        <td colspan="2">APP查询GPS信息（一条，最新）- /fw/public/api/gps-collections/last_record/1/devid_filter/${device_id} - GET </td>
+        <td colspan="2">APP查询GPS信息（一条，最新）- /fw/public/api/gps-collections/last_record/1/devid_filter/${device_id}?ak=${token} - GET </td>
     </tr>
     <tr>
         <td colspan="2">获取GPS的最新信息,返回最近一条。
@@ -16,6 +16,10 @@
     <tr>
         <td>device_id</td>
         <td>提交的手杖设备号</td>
+    </tr>
+    <tr>
+        <td>ak</td>
+        <td>token的值</td>
     </tr>
     <tr>
         <td>
