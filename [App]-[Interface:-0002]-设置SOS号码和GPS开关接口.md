@@ -44,7 +44,7 @@
     "status":"Sim error"
 }
 </pre></td>
-        <td>SIM卡改变。</td>
+        <td>SIM卡改变。(注意: 之前有区分锁卡和不锁卡, 该返回值已弃用)</td>
     </tr>
     <tr>
         <td>
