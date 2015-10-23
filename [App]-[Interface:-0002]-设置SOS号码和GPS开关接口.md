@@ -17,6 +17,10 @@
         <td>提交的手杖设备号</td>
     </tr>
     <tr>
+        <td>ak</td>
+        <td>token的值</td>
+    </tr>
+    <tr>
         <td>sos_one</td>
         <td>1号SOS号码</td>
     </tr>
@@ -27,6 +31,26 @@
     <tr>
         <td>gps_switch</td>
         <td>是否开启GPS上报</td>
+    </tr>
+    <tr>
+        <td colspan="2">输出参数</td>
+    </tr>
+    <tr>
+        <td>返回示例代码</td>
+        <td>说明</td>
+    </tr>
+    <tr>
+        <td>
+<pre>
+{
+    "status":{
+        "code":100001,
+        "message":"denied"
+    },
+    "data":null
+}
+</pre></td>
+        <td>Token 错误。</td>
     </tr>
     <tr>
         <td>
