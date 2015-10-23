@@ -7,10 +7,12 @@
 GPS位置信息表 gps-collections：
 * device_id - 设备号
 * orientation - 电量
+* battery - 电量
 * latitude - 经度
 * longitude - 纬度
 * acc - 定位的精准度单位米
 * cell_id - 蜂窝小区ID的位置 (基站数据Part 1)
 * lac - 位置区码 (基站数据Part 2)
-* plmn - 移动公司识别号
-* created time - 发送时间
+* plmn - 移动公司的识别码，比如在我们中国，46000是中国移动，46001是中国电信
+* imsi - sim卡的移动识别码，全球唯一的
+* created_time - 发送时间
