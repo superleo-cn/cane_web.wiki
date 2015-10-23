@@ -1,9 +1,9 @@
 <table>
     <tr>
-        <td colspan="2">查询状态信息接口 - /fw/public/gps-collections/devid_filter/${device_id}/time/${timestamp}- GET </td>
+        <td colspan="2">查询GPS轨迹信息 - /fw/public/gps-collections/devid_filter/${device_id}/time/${time} - GET </td>
     </tr>
     <tr>
-        <td colspan="2">has_new_data 为1时说明没有同步成功，为0时候说明同步成功，当程序退出时也同步消息，如不成功，则下次心跳再同步。
+        <td colspan="2">获取GPS的规矩信息。
   </td>
     </tr>
     <tr>
@@ -88,3 +88,4 @@
 
 相关参数说明：
 
+* flag=0为GPS信息，flag=1为基站信息。
