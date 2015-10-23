@@ -1,6 +1,6 @@
 <table>
     <tr>
-        <td colspan="2">查询状态信息接口 - /fw/public/gps-collections/devid_filter/UAST0009998/time/1427019180 - GET </td>
+        <td colspan="2">查询状态信息接口 - /fw/public/gps-collections/devid_filter/${device_id}/time/${timestamp}- GET </td>
     </tr>
     <tr>
         <td colspan="2">has_new_data 为1时说明没有同步成功，为0时候说明同步成功，当程序退出时也同步消息，如不成功，则下次心跳再同步。
@@ -19,7 +19,7 @@
     </tr>
     <tr>
         <td>time</td>
-        <td>请求时间</td>
+        <td>请求时间 (long类型，精确到yyyyMMddHHmmss)</td>
     </tr>
     <tr>
         <td>
