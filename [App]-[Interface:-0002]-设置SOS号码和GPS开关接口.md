@@ -1,6 +1,6 @@
 <table>
     <tr>
-        <td colspan="2">设置SOS号码和GPS开关接口 - /fw/public/gz-datas/updatedata - POST</td>
+        <td colspan="2">设置SOS号码和GPS开关接口 - /fw/public/gz-datas/updatedata?ak=${token} - POST</td>
     </tr>
     <tr>
         <td colspan="2">通过App去更新服务器上手杖的SOS号码和GPS开关接口。</td>
