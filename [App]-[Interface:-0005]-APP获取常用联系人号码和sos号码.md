@@ -62,5 +62,5 @@
 
 相关参数说明：
 
-* flag - 0为GPS信息，1为基站信息。
-* pageCount - 分页得到的总数，分页大小在后台自己配置
+* sos_phone - SOS号码列表。
+* phone_num - 常用联系人列表
