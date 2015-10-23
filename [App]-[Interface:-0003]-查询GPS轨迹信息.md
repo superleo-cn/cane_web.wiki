@@ -30,10 +30,61 @@
 </pre></td>
         <td>未注册。</td>
     </tr>
+    <tr>
+        <td>
+<pre>
+{  
+    "status":"Sim error"
+}
+</pre></td>
+        <td>SIM卡改变。(注意: 之前有区分锁卡和不锁卡, 该返回值已弃用)</td>
+    </tr>
+    <tr>
+        <td>
+<pre>
+{
+    "status":{
+        "code":20061,
+        "message":"Success"
+    },
+    "data":{
+        "100":{
+            "latitude":"22.571367",
+            "longitude":"113.861725",
+            "created":"2015-03-24 11:17:21",
+            "orientation":"2",
+            "acc":"7.000000",
+            "flag":0,
+            "cell_id":"21153",
+            "lac":"9529"
+        },
+        "101":{
+            "latitude":"22.571362",
+            "longitude":"113.862228",
+            "created":"2015-03-24 11:11:23",
+            "orientation":"2",
+            "acc":"7.600000",
+            "flag":0,
+            "cell_id":"21153",
+            "lac":"9529"
+        },
+        "102":{
+            "latitude":"22.571573",
+            "longitude":"113.862427",
+            "created":"2015-03-24 11:05:18",
+            "orientation":"2",
+            "acc":"8.800000",
+            "flag":0,
+            "cell_id":"21153",
+            "lac":"9529"
+        }
+    },
+    "pageCount":199
+}
+</pre></td>
+        <td>成功信息</td>
+    </tr>
 </table>
 
 相关参数说明：
 
-* gps_switch - 控制手杖是否上报定位信息
-* sos_one - 1号联系人
-* sos_two - 2号联系人
