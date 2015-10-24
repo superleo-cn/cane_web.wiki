@@ -3,7 +3,7 @@
         <td colspan="2">查询GPS轨迹信息 - /fw/public/gps-collections/devid_filter/${device_id}/time/${time}/page/${page}?ak=${token} - GET </td>
     </tr>
     <tr>
-        <td colspan="2">获取GPS的规矩信息。</td>
+        <td colspan="2">获取GPS的规矩信息。返回的数据就是传入时间time往后固定大小(page_size)的数据量。</td>
     </tr>
     <tr>
         <td colspan="2">输入参数</td>
