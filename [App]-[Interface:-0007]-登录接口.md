@@ -1,9 +1,9 @@
 <table>
     <tr>
-        <td colspan="2">设置常用联系人和sos号码 - /fw/public/gz-datas/setContacts?ak=${token} - POST</td>
+        <td colspan="2">登录接口 - /fw/public/loginJson - POST</td>
     </tr>
     <tr>
-        <td colspan="2">设置常用联系人和sos号码。
+        <td colspan="2">登录接口，现在是个非常简单的实现，只要设备号存在就行。
   </td>
     </tr>
     <tr>
@@ -16,18 +16,6 @@
     <tr>
         <td>device_id</td>
         <td>提交的手杖设备号</td>
-    </tr>
-    <tr>
-        <td>ak</td>
-        <td>Token的值</td>
-    </tr>
-    <tr>
-        <td>sos_one</td>
-        <td>1号sos号码</td>
-    </tr>
-    <tr>
-        <td>sos_two</td>
-        <td>2号sos号码</td>
     </tr>
     <tr>
         <td>phone_num</td>
@@ -44,10 +32,28 @@
         <td>
 <pre>
 {  
-    "status":"success"
+    "status":"1"
 }
 </pre></td>
-        <td>成功信息。</td>
+        <td>登录成功。</td>
+    </tr>
+    <tr>
+        <td>
+<pre>
+{  
+    "status":"0"
+}
+</pre></td>
+        <td>登录失败。</td>
+    </tr>
+    <tr>
+        <td>
+<pre>
+{  
+    "status":"-1"
+}
+</pre></td>
+        <td>登录后台出错。</td>
     </tr>
 </table>
 
