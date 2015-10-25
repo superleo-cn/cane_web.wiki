@@ -3,7 +3,7 @@
         <td colspan="2">登录接口 - /fw/public/loginJson - POST</td>
     </tr>
     <tr>
-        <td colspan="2">登录接口，现在是个非常简单的实现，只要设备号存在就行。
+        <td colspan="2">登录接口，现在是个非常简单的实现，只要设备号存在就行。客户端得到Token以后，可以缓存1周，超过1周，则自动注销，强行要求再次点击登录。
   </td>
     </tr>
     <tr>
@@ -16,10 +16,6 @@
     <tr>
         <td>device_id</td>
         <td>提交的手杖设备号</td>
-    </tr>
-    <tr>
-        <td>phone_num</td>
-        <td>联系人列表(phone_num=张三：12369,李四：96312,王五：96310)</td>
     </tr>
     <tr>
         <td colspan="2">输出参数</td>
