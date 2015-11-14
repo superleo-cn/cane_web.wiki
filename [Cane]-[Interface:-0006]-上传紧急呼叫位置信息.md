@@ -16,7 +16,7 @@
         <td>说明</td>
     </tr>
     <tr>
-        <td>device_id</td>
+        <td>deviceId</td>
         <td>提交的手杖设备号</td>
     </tr>
     <tr>
