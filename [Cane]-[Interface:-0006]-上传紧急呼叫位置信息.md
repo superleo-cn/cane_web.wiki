@@ -1,6 +1,6 @@
 <table>
     <tr>
-        <td colspan="2">上传紧急呼叫位置信息接口 - /fw/public/api/gz-data-apis/soslocation - POST</td>
+        <td colspan="2">上传紧急呼叫位置信息接口 - /fw/public/api/gz-data-apis/sosLocation - POST</td>
     </tr>
     <tr>
         <td colspan="2">上传紧急呼叫位置信息。
